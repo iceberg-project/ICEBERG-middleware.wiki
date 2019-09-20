@@ -3,7 +3,7 @@ ICEBERG (Imagery Cyber-infrastructure and Extensible Building blocks to Enhance 
 
 If you have any questions or comments please visit the [[FAQ page|FAQ]], open an issue here or contact iceberg-ci@googlegroups.com
 
-Useful links:
-[ICEBERG webpage](https://iceberg-project.github.io/index.html)
-[GitHub Home](https://github.com/iceberg-project)
-[XSEDE](https://www.xsede.org/)
+Useful links:<br/>
+[ICEBERG webpage](https://iceberg-project.github.io/index.html)<br/>
+[GitHub Home](https://github.com/iceberg-project)<br/>
+[XSEDE](https://www.xsede.org/)<br/>
