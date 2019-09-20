@@ -1,1 +1,0 @@
-## Q1. How do I use ICEBERG?
