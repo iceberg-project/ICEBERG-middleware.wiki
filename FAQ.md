@@ -3,6 +3,8 @@
 ## Q1. What is ICEBERG-middleware?
 Middleware enables communication and data management for distributed applications.  For ICEBERG this is a layer between user inputs via command line (or, in the future, possibly Jupyter notebooks) and high performance computing (HPC) systems.  The user provides a dataset (images) and processing parameters such as model name, requested resources, and use case.  The middleware has been created to use pipelines, stages, and tasks to optimize and parallelize the image processing code for execution on HPC systems. 
 ## Q2. Who may want to use ICEBERG?
+The first version of ICEBERG is geared toward students and scientists in geology, biology, and ecology fields.  However, the system is flexible enough to handle deployment of codes in many other disciplines. 
 ## Q2. What are the ICEBERG pilot use cases?
+The ICEBERG project started with 4 pilot use cases: Seals detection, penguin colony detection, Arctic stream delineation, and pan-Antarctic landcover.  As of 9/06/19, the seals processing code and middleware is publicly available while the other use are in various stages of development.  See the individual repositories of iceberg-project or contact iceberg-ci@googlegroups.com for the current status.
 ## Q2. How do I use ICEBERG?
 * [[README|https://github.com/iceberg-project/ICEBERG-middleware/blob/devel/README.md]]
