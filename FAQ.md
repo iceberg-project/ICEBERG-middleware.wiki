@@ -5,6 +5,8 @@ Middleware enables communication and data management for distributed application
 ## Q2. Who may want to use ICEBERG?
 The first version of ICEBERG is geared toward students and scientists in geology, biology, and ecology fields.  However, the system is flexible enough to handle deployment of codes in many other disciplines. 
 ## Q2. What are the ICEBERG pilot use cases?
-The ICEBERG project started with 4 pilot use cases: Seals detection, penguin colony detection, Arctic stream delineation, and pan-Antarctic landcover.  As of 9/06/19, the seals processing code and middleware is publicly available while the other use are in various stages of development.  See the individual repositories of iceberg-project or contact iceberg-ci@googlegroups.com for the current status.
+The ICEBERG project started with 4 pilot use cases: Seals detection, penguin colony detection, Arctic stream delineation, and pan-Antarctic landcover.  As of 9/06/19, the seals processing code and middleware is publicly available while the other use cases are in various stages of development.  See the individual repositories of iceberg-project or contact iceberg-ci@googlegroups.com for the current status.
+## Q2. What are the system requirements to use ICEBERG?
+ICEBERG is written in Python and can run from most any desktop or laptop device.  Dependencies are installed automatically via pip.  Access to HPC resources is recommended for full functionality be it a campus cluster or national supercompter.  We use PSC's XSEDE machine 'bridges' (see https://portal.xsede.org/allocations/startup for information on Startup allocations.)  
 ## Q2. How do I use ICEBERG?
 * [[README|https://github.com/iceberg-project/ICEBERG-middleware/blob/devel/README.md]]
