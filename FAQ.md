@@ -10,6 +10,6 @@ The ICEBERG project started with 4 pilot use cases: Seals detection, penguin col
 ## Q4. What are the system requirements to use ICEBERG?
 ICEBERG is written in Python and can run from most any desktop or laptop device.  Dependencies are installed automatically via pip.  Access to HPC resources is recommended for full functionality be it a campus cluster or national supercompter.  We use PSC's XSEDE machine 'bridges' (see https://portal.xsede.org/allocations/startup for information on Startup allocations.)  GPUs may be required depending on the processing code.
 ## Q5. How do I use ICEBERG?
-First, some assembly is required.  You will install the middleware on a VM (virtual machine) locally (or perhaps on something like XSEDE's JetStream) and the processing code on the HPC.
+First, some assembly is required.  You will install the middleware on a VM (virtual machine) locally (or perhaps on something like XSEDE's JetStream) and install the processing code on the HPC.
 See:
 * [[README|https://github.com/iceberg-project/ICEBERG-middleware/blob/devel/README.md]]
