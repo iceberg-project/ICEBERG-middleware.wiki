@@ -1,3 +1,2 @@
-[[Home]]
-
-[[FAQ]]
+* [[Home|home]]
+* [[FAQ|faq]]
