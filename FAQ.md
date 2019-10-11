@@ -13,3 +13,5 @@ ICEBERG is written in Python and can run from most any desktop or laptop device.
 First, some assembly is required.  You will install the middleware on a VM (virtual machine) locally (or perhaps on something like XSEDE's JetStream) and install the processing code on the HPC.
 See:
 * [[README|https://github.com/iceberg-project/ICEBERG-middleware/blob/devel/README.md]]
+## Q5. How does ICEBERG NOT do?
+ICEBERG is not intended to develop code or train CNN models.  We also do not supply compute resources, such as XSEDE.  The individual PIs of ICEBERG may be kind enough to offer consultation on code development, training, using your own local compute resources of preparing a proposal for a national compute allocation.
